@@ -1,16 +1,17 @@
-## Hi there 👋
+## 「白鳳」について
 
-<!--
-**Hakuho1215/Hakuho1215** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Who is "Hakuho?"
+（基本的に）TurboWarpで活動しているプログラマー。そして音ゲーマーでもある。
+34OSの共同開発者。日本語ロケール、ちょっとだけ仕様とかも考えてます。
+TurboWarp歴4年、Scratch歴7年。なんでこんなに続いてるんだろう。なりきりもやってます。
+なおコード書けない。だからTurboWarpなんだよ（）
 
-Here are some ideas to get you started:
+## Links
+- YouTube: https://www.youtube.com/@Hakuho_WhiteCat
+- Discord: 34osdev_hakuho (No Link)
+- Zenn: https://zenn.dev/hakuho1215
+- Majdata: (アカウント作ってるけど何もないので公開しません)
+- Gamejolt: https://gamejolt.com/@Hakuho1215
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contribute Project(s)
+- [34OS](https://github.com/nekomimi0128/34OS) / Developer
