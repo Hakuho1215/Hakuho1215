@@ -8,7 +8,7 @@ TurboWarp歴4年、Scratch歴7年。なんでこんなに続いてるんだろ�
 
 ## Links
 - YouTube: https://www.youtube.com/@Hakuho_WhiteCat
-- Discord: 34osdev_hakuho (No Link)
+- Discord: https://discord.com/users/34osdev_hakuho
 - Zenn: https://zenn.dev/hakuho1215
 - Majdata: (アカウント作ってるけど何もないので公開しません)
 - Gamejolt: https://gamejolt.com/@Hakuho1215
