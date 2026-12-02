@@ -13,5 +13,5 @@ TurboWarp歴4年、Scratch歴7年。なんでこんなに続いてるんだろ�
 - Majdata: (アカウント作ってるけど何もないので公開しません)
 - Gamejolt: https://gamejolt.com/@Hakuho1215
 
-## Contribute Project(s)
+## Contributed(or ing) Project(s)
 - [34OS](https://github.com/nekomimi0128/34OS) / Developer
